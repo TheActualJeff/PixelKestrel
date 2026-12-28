@@ -1,0 +1,50 @@
+<p align="center"><img src="pixelkestrel.png" width="104" alt="PixelKestrel golden eye and kestrel"></p>
+<h1 align="center">PixelKestrel</h1>
+<p align="center"><strong>Image browser and viewer for Windows</strong><br><strong>Free for any use, including personal and commercial work.</strong><br>Watch new renders arrive, compare versions and collect your favorites without moving the originals.</p>
+<p align="center"><a href="Download.md"><strong>Download for Windows x64</strong></a> · <a href="#first-steps">First steps</a> · <a href="#supported-formats">Formats</a> · <a href="#credits">Credits</a></p>
+
+[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.29/PixelKestrel-Setup-v0.1.29.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.29/PixelKestrel-v0.1.29.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.29/SHA256SUMS.txt)
+
+![The Horizons Live Collection in Classic, with a grid of twenty landscape illustrations](collections-classic.png)
+
+## From a folder full of renders to a shortlist
+
+**Follow a batch as it finishes.** Point a Live Collection at your output folder and include subfolders. If ComfyUI starts a new date folder overnight, the collection picks it up. Pause updates while you review a set, then resume to catch up.
+
+**Find the version you want.** Compare two images side by side. Star the ones worth keeping or drop a few into the Basket for later. Filter by badge across nested folders to bring back your favorites or images with embedded workflows.
+
+**Keep the files where they are.** Add an image to several collections without creating extra copies. Each collection remembers its own sort order.
+
+## First steps
+
+1. Open a folder and double-click a thumbnail to view it fullscreen.
+2. Middle-click to switch to the Filmstrip Viewer. Pick a neighboring image along the bottom, then middle-click again to return to fullscreen.
+3. Right-click an image in fullscreen and choose **Add to Collection**. Press **Esc** to return to the gallery.
+
+![Filmstrip Viewer displaying Daybreak and the neighboring images in the set](filmstrip-classic.png)
+
+## Make it yours
+
+Rearrange toolbar buttons, customize mouse actions and keyboard shortcuts, or switch among three themes. Preview thumbnail sizes and spacing before you apply them.
+
+![Gallery settings showing a live preview and thumbnail controls](settings-classic.png)
+
+For large folders, open **Settings → Database & Cache → Build Thumbnail Cache**. Stop whenever you need to. Select the same folder again to reuse finished previews.
+
+Drag commands onto the toolbar preview to add them, or drag a button off to remove it. Press **Esc** to cancel a drag.
+
+![Classic toolbar customizer with the Golden Eye icons](toolbars-classic.png)
+
+[Installation and cache tips](Download.md)
+
+## Supported formats
+
+Browse JPEG, PNG, GIF, WebP, BMP, TIFF, ICO, JPEG XR, JPEG XL, PSD and XCF files. AVIF and camera RAW support depend on the decoders installed in Windows. Layered previews may differ from the original editor. Open **Help → System Information** to check your computer.
+
+## Credits
+
+**Designed by Jeff. Built with Lyra.**
+
+PixelKestrel uses the [Microsoft .NET Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), [JPEG XL](https://github.com/libjxl/libjxl), [WebP](https://github.com/webmproject/libwebp) and other libraries. See the [third-party notices](THIRD-PARTY-NOTICES.txt) for the full credits and license texts.
+
+PixelKestrel is a free download. The application source is private.
