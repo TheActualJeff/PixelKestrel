@@ -4,7 +4,7 @@
 
 **Free for any use, including personal and commercial work.**
 
-PixelKestrel 0.1.30 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.30/PixelKestrel-Setup-v0.1.30.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.30/PixelKestrel-v0.1.30.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.30/SHA256SUMS.txt)
+PixelKestrel 0.1.31 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.31/PixelKestrel-Setup-v0.1.31.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.31/PixelKestrel-v0.1.31.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.31/SHA256SUMS.txt)
 
 Both downloads are unsigned. Windows may display a warning.
 
@@ -18,6 +18,8 @@ Both editions include the [updated third-party notices](THIRD-PARTY-NOTICES.txt)
 If you install the runtime yourself, choose **.NET Desktop Runtime** for **Windows x64** on the Microsoft download page. The portable edition also requires this runtime.
 
 ## After installation
+
+- **PixelShrike** — With PixelShrike installed, select a supported image and click **Send to PixelShrike** or press **Ctrl+E**. The button is hidden when the editor is unavailable.
 
 - **Live Collections** — Right-click a folder and choose **Create Live Collection from Folder**. Include subfolders to follow nested folders. A green dot means updates are active.
 - **ComfyUI** — Drag a compatible PNG with embedded workflow data onto the ComfyUI canvas to load the workflow. ComfyUI is a separate application.
