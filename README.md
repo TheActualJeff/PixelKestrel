@@ -3,7 +3,7 @@
 <p align="center"><strong>Image browser and viewer for Windows</strong><br><strong>Free for any use, including personal and commercial work.</strong><br>Watch new renders arrive, compare versions and collect your favorites without moving the originals.</p>
 <p align="center"><a href="Download.md"><strong>Download for Windows x64</strong></a> · <a href="#first-steps">First steps</a> · <a href="#supported-formats">Formats</a> · <a href="#credits">Credits</a></p>
 
-[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.31/PixelKestrel-Setup-v0.1.31.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.31/PixelKestrel-v0.1.31.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.31/SHA256SUMS.txt)
+[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/PixelKestrel-Setup-v0.1.32.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/PixelKestrel-v0.1.32.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/SHA256SUMS.txt)
 
 ![The Horizons Live Collection in Classic, with a grid of twenty landscape illustrations](collections-classic.png)
 
@@ -12,6 +12,8 @@
 **Follow a batch as it finishes.** Point a Live Collection at your output folder and include subfolders. If ComfyUI starts a new date folder overnight, the collection picks it up. Pause updates while you review a set, then resume to catch up.
 
 **Find the version you want.** Compare two images side by side. Star the ones worth keeping or drop a few into the Basket for later. Filter by badge across nested folders to bring back your favorites or images with embedded workflows.
+
+**Arrange a folder by hand.** Drag one or more thumbnails between images. Switch back to **Sort → Custom** any time to restore the order you saved for that folder. Drag collections and favorite folders up or down to put the ones you use most at the top.
 
 **Keep the files where they are.** Add an image to several collections without creating extra copies. Each collection remembers its own sort order.
 

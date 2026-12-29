@@ -4,7 +4,7 @@
 
 **Free for any use, including personal and commercial work.**
 
-PixelKestrel 0.1.31 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.31/PixelKestrel-Setup-v0.1.31.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.31/PixelKestrel-v0.1.31.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.31/SHA256SUMS.txt)
+PixelKestrel 0.1.32 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/PixelKestrel-Setup-v0.1.32.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/PixelKestrel-v0.1.32.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/SHA256SUMS.txt)
 
 Both downloads are unsigned. Windows may display a warning.
 
@@ -18,6 +18,9 @@ Both editions include the [updated third-party notices](THIRD-PARTY-NOTICES.txt)
 If you install the runtime yourself, choose **.NET Desktop Runtime** for **Windows x64** on the Microsoft download page. The portable edition also requires this runtime.
 
 ## After installation
+
+- **Custom sorting** — Drop images between thumbnails to save a custom order for that folder. Dropping onto a folder targets it for file transfer.
+- **Collections and favorite folders** — Drag to reorder. Use the wheel while dragging, press Escape to cancel, or right-click a row for Move Up and Move Down.
 
 - **PixelShrike** — With PixelShrike installed, select a supported image and click **Send to PixelShrike** or press **Ctrl+E**. The button is hidden when the editor is unavailable.
 
