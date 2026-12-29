@@ -4,11 +4,11 @@
 
 **Free for any use, including personal and commercial work.**
 
-PixelKestrel 0.1.29 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.29/PixelKestrel-Setup-v0.1.29.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.29/PixelKestrel-v0.1.29.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.29/SHA256SUMS.txt)
+PixelKestrel 0.1.30 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.30/PixelKestrel-Setup-v0.1.30.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.30/PixelKestrel-v0.1.30.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.30/SHA256SUMS.txt)
 
 Both downloads are unsigned. Windows may display a warning.
 
-The [updated third-party notices](THIRD-PARTY-NOTICES.txt) supplement the copy shipped with 0.1.29. The original downloads and their checksums are unchanged.
+Both editions include the [updated third-party notices](THIRD-PARTY-NOTICES.txt). You can also read them in **Help → About PixelKestrel → Third-party Notices**.
 
 | Edition | Which should I choose? |
 | --- | --- |
