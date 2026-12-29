@@ -1,3 +1,12 @@
+PixelKestrel | Credits and third-party notices
+
+Designed by Jeff. Built with Lyra.
+PixelKestrel was developed with AI assistance using OpenAI’s ChatGPT and Codex.
+
+PixelKestrel is free for any use, including personal and commercial work.
+The application source is private. The following licenses and notices apply
+to the respective third-party components.
+
 PixelKestrel | JPEG XL codec and dependency notices
 
 
@@ -34,6 +43,30 @@ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
 CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+Additional IP Rights Grant (Patents)
+
+"This implementation" means the copyrightable works distributed by
+Google as part of the JPEG XL project.
+
+Google hereby grants to You a perpetual, worldwide, non-exclusive,
+no-charge, royalty-free, irrevocable (except as stated in this section)
+patent license to make, have made, use, offer to sell, sell, import,
+transfer and otherwise run, modify and propagate the contents of this
+implementation of JPEG XL, where such license applies only to those patent
+claims, both currently owned or controlled by Google and acquired in
+the future, licensable by Google that are necessarily infringed by this
+implementation of JPEG XL.  This grant does not include claims that would be
+infringed only as a consequence of further modification of this
+implementation.  If you or your agent or exclusive licensee institute or
+order or agree to the institution of patent litigation against any
+entity (including a cross-claim or counterclaim in a lawsuit) alleging
+that this implementation of JPEG XL or any code incorporated within this
+implementation of JPEG XL constitutes direct or contributory patent
+infringement, or inducement of patent infringement, then any patent
+rights granted to you under this License for this implementation of JPEG XL
+shall terminate as of the date such litigation is filed.
 
 
 Brotli 1.2.0
@@ -661,7 +694,20 @@ BSD Zero Clause License (0BSD)
 https://github.com/tukaani-project/xz/blob/v5.8.2/COPYING
 https://github.com/tukaani-project/xz/blob/v5.8.2/COPYING.0BSD
 
+Permission to use, copy, modify, and/or distribute this
+software for any purpose with or without fee is hereby granted.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL
+WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL
+THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR
+CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT,
+NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
+CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
 bzip2 (libbz2-1.dll)
+https://github.com/libarchive/bzip2/blob/bzip2-1.0.8/LICENSE
 This program, "bzip2", the associated library "libbzip2", and all
 documentation, are copyright (C) 1996-2019 Julian R Seward.  All
 rights reserved.
@@ -701,7 +747,13 @@ Julian Seward, jseward@acm.org
 bzip2/libbzip2 version 1.0.8 of 13 July 2019
 
 
-PixelKestrel | WebP
+PixelKestrel | WebP and SharpYUV
+libwebp-7.dll, libwebpdemux-2.dll and libsharpyuv-0.dll
+https://github.com/webmproject/libwebp/blob/main/COPYING
+https://github.com/webmproject/libwebp/blob/main/PATENTS
+https://github.com/webmproject/libwebp/blob/main/sharpyuv/sharpyuv.c
+
+SharpYUV: Copyright 2022 Google Inc. All Rights Reserved.
 
 Copyright (c) 2010, Google Inc. All rights reserved.
 

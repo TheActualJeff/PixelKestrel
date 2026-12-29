@@ -8,6 +8,8 @@ PixelKestrel 0.1.29 · [Download Setup](https://github.com/TheActualJeff/PixelKe
 
 Both downloads are unsigned. Windows may display a warning.
 
+The [updated third-party notices](THIRD-PARTY-NOTICES.txt) supplement the copy shipped with 0.1.29. The original downloads and their checksums are unchanged.
+
 | Edition | Which should I choose? |
 | --- | --- |
 | **Setup** | Recommended for regular use. Choose shortcuts and optional Open With integration. Close PixelKestrel before upgrading. |

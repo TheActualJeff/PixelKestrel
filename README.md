@@ -47,6 +47,6 @@ Browse JPEG, PNG, GIF, WebP, BMP, TIFF, ICO, JPEG XR, JPEG XL, PSD and XCF files
 
 *PixelKestrel was developed with AI assistance using OpenAI’s ChatGPT and Codex.*
 
-PixelKestrel uses the [Microsoft .NET Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), [JPEG XL](https://github.com/libjxl/libjxl), [WebP](https://github.com/webmproject/libwebp) and other libraries. See the [third-party notices](THIRD-PARTY-NOTICES.txt) for the full credits and license texts.
+PixelKestrel uses the [Microsoft .NET Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), [JPEG XL](https://github.com/libjxl/libjxl), [WebP and SharpYUV](https://github.com/webmproject/libwebp), [XZ Utils (liblzma)](https://github.com/tukaani-project/xz) and other libraries. See the [current third-party notices](THIRD-PARTY-NOTICES.txt) for component credits, license texts and patent grants.
 
 PixelKestrel is a free download. The application source is private.
