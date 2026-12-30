@@ -3,7 +3,7 @@
 <p align="center"><strong>Image browser and viewer for Windows</strong><br><strong>Free for any use, including personal and commercial work.</strong><br>Watch new renders arrive, compare versions and collect your favorites without moving the originals.</p>
 <p align="center"><a href="Download.md"><strong>Download for Windows x64</strong></a> · <a href="#first-steps">First steps</a> · <a href="#supported-formats">Formats</a> · <a href="#credits">Credits</a></p>
 
-[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/PixelKestrel-Setup-v0.1.32.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/PixelKestrel-v0.1.32.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/SHA256SUMS.txt)
+[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/PixelKestrel-Setup-v0.1.33.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/PixelKestrel-v0.1.33.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/SHA256SUMS.txt)
 
 ![The Horizons Live Collection in Classic, with a grid of twenty landscape illustrations](collections-classic.png)
 
@@ -40,6 +40,10 @@ Drag commands onto the toolbar preview to add them, or drag a button off to remo
 [Installation and cache tips](Download.md)
 
 ## Supported formats
+
+**Amiga images** — Open indexed ILBM and 8-bit chunky PBM images with .iff, .ilbm or .lbm extensions. The viewer supports ByteRun1 compression, HAM6, HAM8, Extra Half-Brite, ILBM masks, transparent color indices and pixel aspect correction. IFF animations and 24-plane images are outside this release.
+
+**Phone photos** — JPEG thumbnails and the viewer follow the camera’s orientation tag. Older JPEG thumbnails refresh as needed. The original files stay untouched.
 
 Browse JPEG, PNG, GIF, WebP, BMP, TIFF, ICO, JPEG XR, JPEG XL, PSD and XCF files. AVIF and camera RAW support depend on the decoders installed in Windows. Layered previews may differ from the original editor. Open **Help → System Information** to check your computer.
 

@@ -4,7 +4,7 @@
 
 **Free for any use, including personal and commercial work.**
 
-PixelKestrel 0.1.32 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/PixelKestrel-Setup-v0.1.32.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/PixelKestrel-v0.1.32.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.32/SHA256SUMS.txt)
+PixelKestrel 0.1.33 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/PixelKestrel-Setup-v0.1.33.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/PixelKestrel-v0.1.33.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/SHA256SUMS.txt)
 
 Both downloads are unsigned. Windows may display a warning.
 
@@ -17,7 +17,18 @@ Both editions include the [updated third-party notices](THIRD-PARTY-NOTICES.txt)
 
 If you install the runtime yourself, choose **.NET Desktop Runtime** for **Windows x64** on the Microsoft download page. The portable edition also requires this runtime.
 
+## Checking for updates
+
+Use **Help → Check for Update**. To check automatically, enable **Settings → General → Startup → Check for updates on startup**. This is off by default. Startup checks contact GitHub and prompt only when a newer stable release is available.
+
+Choose **Later** to skip the download. On an installed copy, **Download and Install** checks Setup against GitHub’s published SHA-256 digest before launching it. Windows may ask for approval or block unsigned software. After a successful upgrade, Setup reopens PixelKestrel unless Windows requires a restart. Portable users can choose **View Downloads** to get the next version manually.
+
 ## After installation
+
+- **Amiga IFF** — Open .iff, .ilbm or .lbm images through the file browser. Setup can add these extensions to Open With. See [Supported formats](README.md#supported-formats) for details.
+- **Fullscreen** — Right-click to add the displayed image to the Basket or delete it. Delete in a manual collection removes membership only. Linked collections are read-only.
+- **Customization** — Right-click the toolbar or status bar and choose **Configure Layout** to open its settings.
+- **Menu Bar** — Use the toolbar button to hide the menu. Press **F10** to bring it back. Add the button to a saved layout under **Settings → Interface → Toolbars**.
 
 - **Custom sorting** — Drop images between thumbnails to save a custom order for that folder. Dropping onto a folder targets it for file transfer.
 - **Collections and favorite folders** — Drag to reorder. Use the wheel while dragging, press Escape to cancel, or right-click a row for Move Up and Move Down.
