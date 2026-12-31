@@ -3,7 +3,7 @@
 <p align="center"><strong>Image browser and viewer for Windows</strong><br><strong>Free for any use, including personal and commercial work.</strong><br>Watch new renders arrive, compare versions and collect your favorites without moving the originals.</p>
 <p align="center"><a href="Download.md"><strong>Download for Windows x64</strong></a> · <a href="#first-steps">First steps</a> · <a href="#supported-formats">Formats</a> · <a href="#credits">Credits</a></p>
 
-[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/PixelKestrel-Setup-v0.1.33.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/PixelKestrel-v0.1.33.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/SHA256SUMS.txt)
+[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.34/PixelKestrel-Setup-v0.1.34.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.34/PixelKestrel-v0.1.34.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.34/SHA256SUMS.txt)
 
 ![The Horizons Live Collection in Classic, with a grid of twenty landscape illustrations](collections-classic.png)
 
@@ -26,6 +26,10 @@
 ![Filmstrip Viewer displaying Daybreak and the neighboring images in the set](filmstrip-classic.png)
 
 ## Make it yours
+
+**Folder Colour** — Right-click a folder and choose **Folder Colour**. Pick a colour, rename the six labels under **Edit Labels…**, or use **Clear Colour**. The colours appear in the folder tree and gallery and stay local to PixelKestrel.
+
+**Save Frame** — Open an animated GIF or WebP in the viewer. Move the pointer to show the pause and save buttons, or right-click and choose **Save Current Frame As…**. Save the displayed frame as a full-resolution PNG with transparency. Use the play button to resume paused playback.
 
 Rearrange toolbar buttons, customize mouse actions and keyboard shortcuts, or switch among three themes. Preview thumbnail sizes and spacing before you apply them.
 

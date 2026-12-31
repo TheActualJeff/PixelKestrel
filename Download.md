@@ -4,7 +4,7 @@
 
 **Free for any use, including personal and commercial work.**
 
-PixelKestrel 0.1.33 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/PixelKestrel-Setup-v0.1.33.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/PixelKestrel-v0.1.33.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.33/SHA256SUMS.txt)
+PixelKestrel 0.1.34 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.34/PixelKestrel-Setup-v0.1.34.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.34/PixelKestrel-v0.1.34.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.34/SHA256SUMS.txt)
 
 Both downloads are unsigned. Windows may display a warning.
 
@@ -24,6 +24,10 @@ Use **Help → Check for Update**. To check automatically, enable **Settings →
 Choose **Later** to skip the download. On an installed copy, **Download and Install** checks Setup against GitHub’s published SHA-256 digest before launching it. Windows may ask for approval or block unsigned software. After a successful upgrade, Setup reopens PixelKestrel unless Windows requires a restart. Portable users can choose **View Downloads** to get the next version manually.
 
 ## After installation
+
+**Folder Colour** — Right-click a folder and choose **Folder Colour**. Pick a colour, rename the six labels under **Edit Labels…**, or use **Clear Colour**. The colours appear in the folder tree and gallery and stay local to PixelKestrel.
+
+**Save Frame** — Open an animated GIF or WebP in the viewer. Move the pointer to show the pause and save buttons, or right-click and choose **Save Current Frame As…**. Save the displayed frame as a full-resolution PNG with transparency. Use the play button to resume paused playback.
 
 - **Amiga IFF** — Open .iff, .ilbm or .lbm images through the file browser. Setup can add these extensions to Open With. See [Supported formats](README.md#supported-formats) for details.
 - **Fullscreen** — Right-click to add the displayed image to the Basket or delete it. Delete in a manual collection removes membership only. Linked collections are read-only.
