@@ -3,7 +3,7 @@
 <p align="center"><strong>Image browser and viewer for Windows</strong><br><strong>Free for any use, including personal and commercial work.</strong><br>Watch new renders arrive, compare versions and collect your favorites without moving the originals.</p>
 <p align="center"><a href="Download.md"><strong>Download for Windows x64</strong></a> · <a href="#first-steps">First steps</a> · <a href="#supported-formats">Formats</a> · <a href="#credits">Credits</a></p>
 
-[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.34/PixelKestrel-Setup-v0.1.34.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.34/PixelKestrel-v0.1.34.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.34/SHA256SUMS.txt)
+[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.35/PixelKestrel-Setup-v0.1.35.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.35/PixelKestrel-v0.1.35.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.35/SHA256SUMS.txt)
 
 ![The Horizons Live Collection in Classic, with a grid of twenty landscape illustrations](collections-classic.png)
 
@@ -13,7 +13,7 @@
 
 **Find the version you want.** Compare two images side by side. Star the ones worth keeping or drop a few into the Basket for later. Filter by badge across nested folders to bring back your favorites or images with embedded workflows.
 
-**Arrange a folder by hand.** Drag one or more thumbnails between images. Switch back to **Sort → Custom** any time to restore the order you saved for that folder. Drag collections and favorite folders up or down to put the ones you use most at the top.
+**Arrange a folder by hand.** Drag one or more thumbnails between images. Switch back to **Sort → Custom** any time to restore the order you saved for that folder. Choose **Favorites First** to bring starred images to the top without losing your sort order. Reorder collections with their six-dot handles.
 
 **Keep the files where they are.** Add an image to several collections without creating extra copies. Each collection remembers its own sort order.
 
@@ -27,15 +27,17 @@
 
 ## Make it yours
 
-**Folder Colour** — Right-click a folder and choose **Folder Colour**. Pick a colour, rename the six labels under **Edit Labels…**, or use **Clear Colour**. The colours appear in the folder tree and gallery and stay local to PixelKestrel.
+**Split Folder Pane** — Click the split button beside Collections to open a second pane at Home. Right-click it to choose **Below**, **Above** or **Opposite Side**. Each pane has independent Folders and Collections tabs. Select a folder on either side to browse it. Dropping files into the other pane keeps your gallery in place.
 
-**Save Frame** — Open an animated GIF or WebP in the viewer. Move the pointer to show the pause and save buttons, or right-click and choose **Save Current Frame As…**. Save the displayed frame as a full-resolution PNG with transparency. Use the play button to resume paused playback.
+**Folder Color** — Right-click a folder and choose **Folder Color**. Pick a color, rename the six labels under **Edit Labels…**, or use **Clear Color**. The colors stay local to PixelKestrel. All 23 gallery folder styles keep their shading and photo previews.
 
-Rearrange toolbar buttons, customize mouse actions and keyboard shortcuts, or switch among three themes. Preview thumbnail sizes and spacing before you apply them.
+**Save Frame** — Open an animated GIF or WebP in the viewer. Move the pointer to step through frames, scrub, change speed or play in reverse. Use the Save Frame button or right-click and choose **Save Current Frame As…**. Save the displayed frame as a full-resolution PNG with transparency. Use the play button to resume paused playback.
+
+Try the Silver Glass toolbar icons. Rearrange toolbar buttons, customize mouse actions and keyboard shortcuts, or switch among three themes. Preview thumbnail sizes and spacing before you apply them.
 
 ![Gallery settings showing a live preview and thumbnail controls](settings-classic.png)
 
-For large folders, open **Settings → Database & Cache → Build Thumbnail Cache**. Stop whenever you need to. Select the same folder again to reuse finished previews.
+The status bar shows live counts as folders load. At 90% cache usage an amber indicator appears. Click it to manage the cache. For large folders, open **Settings → Database & Cache → Build Thumbnail Cache**. Stop whenever you need to. Select the same folder again to reuse finished previews.
 
 Drag commands onto the toolbar preview to add them, or drag a button off to remove it. Press **Esc** to cancel a drag.
 
@@ -49,7 +51,7 @@ Drag commands onto the toolbar preview to add them, or drag a button off to remo
 
 **Phone photos** — JPEG thumbnails and the viewer follow the camera’s orientation tag. Older JPEG thumbnails refresh as needed. The original files stay untouched.
 
-Browse JPEG, PNG, GIF, WebP, BMP, TIFF, ICO, JPEG XR, JPEG XL, PSD and XCF files. AVIF and camera RAW support depend on the decoders installed in Windows. Layered previews may differ from the original editor. Open **Help → System Information** to check your computer.
+Browse JPEG, PNG, GIF, WebP, BMP, TIFF, ICO, JPEG XR, JPEG XL, PSD and XCF files. PixelKestrel can also read supported uncompressed 16-bit Bayer DNG photos, static Windows cursors (.cur), older indexed XCF images and XV thumbnails. AVIF and other camera RAW formats depend on the decoders installed in Windows. Layered previews may differ from the original editor. Open **Help → System Information** to check your computer.
 
 ## Credits
 
