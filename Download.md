@@ -4,7 +4,7 @@
 
 **Free for any use, including personal and commercial work.**
 
-PixelKestrel 0.1.35 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.35/PixelKestrel-Setup-v0.1.35.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.35/PixelKestrel-v0.1.35.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.35/SHA256SUMS.txt)
+PixelKestrel 0.1.36 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.36/PixelKestrel-Setup-v0.1.36.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.36/PixelKestrel-v0.1.36.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.36/SHA256SUMS.txt)
 
 Both downloads are unsigned. Windows may display a warning.
 
@@ -25,9 +25,13 @@ Choose **Later** to skip the download. On an installed copy, **Download and Open
 
 ## After installation
 
+**Spacebar preview** — Hover over a thumbnail and hold **Space**. Move across the gallery to preview other images, then release Space to return to the same selection. Adjust the preview under **Settings → Gallery → Thumbnails**.
+
 **Split Folder Pane** — Click the split button beside Collections to open a second pane at Home. Right-click it to choose **Below**, **Above** or **Opposite Side**. Each pane has independent Folders and Collections tabs. Select a folder on either side to browse it. Dropping files into the other pane keeps your gallery in place.
 
 **Folder Color** — Right-click a folder and choose **Folder Color**. Pick a color, rename the six labels under **Edit Labels…**, or use **Clear Color**. The colors stay local to PixelKestrel. All 23 gallery folder styles keep their shading and photo previews.
+
+**Save Animation As** — Right-click an animated GIF or WebP in the viewer and choose **Save Animation As…**. Save a new GIF or WebP in Forward, Reverse or Ping-pong order.
 
 **Save Frame** — Open an animated GIF or WebP in the viewer. Move the pointer to step through frames, scrub, change speed or play in reverse. Use the Save Frame button or right-click and choose **Save Current Frame As…**. Save the displayed frame as a full-resolution PNG with transparency. Use the play button to resume paused playback.
 
