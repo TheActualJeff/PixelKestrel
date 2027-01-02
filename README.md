@@ -3,7 +3,7 @@
 <p align="center"><strong>Image browser and viewer for Windows</strong><br><strong>Free for any use, including personal and commercial work.</strong><br>Watch new renders arrive, compare versions and collect your favorites without moving the originals.</p>
 <p align="center"><a href="Download.md"><strong>Download for Windows x64</strong></a> · <a href="#first-steps">First steps</a> · <a href="#supported-formats">Formats</a> · <a href="#credits">Credits</a></p>
 
-[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.36/PixelKestrel-Setup-v0.1.36.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.36/PixelKestrel-v0.1.36.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.36/SHA256SUMS.txt)
+[Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.37/PixelKestrel-Setup-v0.1.37.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.37/PixelKestrel-v0.1.37.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.37/SHA256SUMS.txt)
 
 ![The Horizons Live Collection in Classic, with a grid of twenty landscape illustrations](collections-classic.png)
 
@@ -26,6 +26,12 @@
 ![Filmstrip Viewer displaying Daybreak and the neighboring images in the set](filmstrip-classic.png)
 
 ## Make it yours
+
+**Basket and Favorites** — Press **B** to toggle Basket membership or **F** to toggle a favorite. Hold **Shift** with either key to open that list. Right-click the Basket badge button to filter by membership. **F11** toggles fullscreen. Change shortcuts in **Settings → Interface → Keyboard Shortcuts**.
+
+**Backup & Restore** — Open **Settings → Database & Cache** to save named backups of your settings and saved lists. Original images stay where they are. Thumbnail cache backup is optional. Before restoring, PixelKestrel saves a safety copy by default. Select the shielded copy and choose **Restore Backup** to undo a restore.
+
+**Slideshow music** — Preview the volume before starting a slideshow. Choose fade-in, shuffle or repeat, then expand the music controls during the show to adjust playback.
 
 **Spacebar preview** — Hover over a thumbnail and hold **Space**. Move across the gallery to preview other images, then release Space to return to the same selection. Adjust the preview under **Settings → Gallery → Thumbnails**.
 

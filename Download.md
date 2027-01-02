@@ -4,7 +4,7 @@
 
 **Free for any use, including personal and commercial work.**
 
-PixelKestrel 0.1.36 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.36/PixelKestrel-Setup-v0.1.36.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.36/PixelKestrel-v0.1.36.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.36/SHA256SUMS.txt)
+PixelKestrel 0.1.37 · [Download Setup](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.37/PixelKestrel-Setup-v0.1.37.exe) · [Download portable](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.37/PixelKestrel-v0.1.37.exe) · [SHA-256 checksums](https://github.com/TheActualJeff/PixelKestrel/releases/download/v0.1.37/SHA256SUMS.txt)
 
 Both downloads are unsigned. Windows may display a warning.
 
@@ -24,6 +24,12 @@ Use **Help → Check for Update**. To check automatically, enable **Settings →
 Choose **Later** to skip the download. On an installed copy, **Download and Open Setup** (**Download and Install** in 0.1.34) checks Setup against GitHub’s published SHA-256 digest before launching it. Windows may ask for approval or block unsigned software. Confirm the existing folder and click **Upgrade** to continue, or **Cancel** to leave the installation unchanged. Open PixelKestrel yourself when Setup finishes, even if the older update prompt says it will reopen. Portable users can choose **View Downloads** to get the next version manually.
 
 ## After installation
+
+**Basket and Favorites** — Press **B** to toggle Basket membership or **F** to toggle a favorite. Hold **Shift** with either key to open that list. Right-click the Basket badge button to filter by membership. **F11** toggles fullscreen. Change shortcuts in **Settings → Interface → Keyboard Shortcuts**.
+
+**Backup & Restore** — Open **Settings → Database & Cache** to save named backups of your settings and saved lists. Original images stay where they are. Thumbnail cache backup is optional. Before restoring, PixelKestrel saves a safety copy by default. Select the shielded copy and choose **Restore Backup** to undo a restore.
+
+**Slideshow music** — Preview the volume before starting a slideshow. Choose fade-in, shuffle or repeat, then expand the music controls during the show to adjust playback.
 
 **Spacebar preview** — Hover over a thumbnail and hold **Space**. Move across the gallery to preview other images, then release Space to return to the same selection. Adjust the preview under **Settings → Gallery → Thumbnails**.
 
